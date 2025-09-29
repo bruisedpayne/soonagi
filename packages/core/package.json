@@ -1,0 +1,31 @@
+{
+  "name": "@soonagi/core",
+  "version": "0.0.1",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "packageManager": "pnpm@10.13.1",
+  "devDependencies": {
+    "@tsconfig/node22": "*",
+    "@types/node": "*",
+    "@types/pg": "^8.15.5",
+    "drizzle-kit": "^0.31.4"
+  },
+  "dependencies": {
+    "@openrouter/ai-sdk-provider": "^1.1.2",
+    "@t3-oss/env-core": "^0.13.8",
+    "ai": "^5.0.15",
+    "better-auth": "*",
+    "drizzle-orm": "^0.44.4",
+    "ioredis": "^5.7.0",
+    "pg": "^8.16.3",
+    "ulid": "^3.0.1",
+    "unstorage": "^1.16.1",
+    "zod": "*"
+  }
+}
